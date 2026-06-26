@@ -1,0 +1,3170 @@
+[
+  {
+    "id": "175f5a30-ae58-4286-842a-4bfd12852399",
+    "employeeId": "GJ678902",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "22a52ed5-e4aa-4043-8b00-5578a18cc73e",
+    "employeeId": "GJ678902",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "90e7e9fa-155a-4345-a8f3-80914edd5dd4",
+    "employeeId": "GJ678903",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6552abda-1ddb-40d6-b594-7116c4f37d73",
+    "employeeId": "GJ678903",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'C'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4582ebbe-d503-4f66-8956-16b00a2895f4",
+    "employeeId": "GJ678903",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "309fa7dd-e93f-4f4e-b86f-1d261d073c46",
+    "employeeId": "GJ678903",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ae9dbfed-e819-4572-a790-b426b2138212",
+    "employeeId": "GJ678903",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "30ab1424-edc8-4e66-9962-576fe6e12c72",
+    "employeeId": "GJ678904",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "498e19f5-8da6-4e11-9c22-5a45d55799fd",
+    "employeeId": "GJ678904",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ee54e3f0-b5b2-4520-9cd5-0ff102c649bd",
+    "employeeId": "GJ678904",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "7adaece1-e2e9-484b-95ee-24dea75ed370",
+    "employeeId": "GJ678904",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "cee5a911-496b-4031-a192-24c22eb5366c",
+    "employeeId": "GJ678904",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'禁止向医疗卫生专业人士提供个人服务，包括任何与医疗卫生专业人士的职业无关、仅医疗卫生专业人士获益的服务。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "A是对的",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "40eee121-159e-4b7b-896e-9f81c2069ad5",
+    "employeeId": "GJ678905",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'BC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b9225be1-6ba7-45c9-b10a-2b0c642f2ce2",
+    "employeeId": "GJ678905",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'通常情况下，在推广型赞助会的专题会中，业务团队可以参加专题会学习疾病/产品相关内容。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "通常情况下是可以的，但需注意个别例外情形（如，Vx涉及POV参会者）。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d7b338fd-064e-42f5-9a5e-cc049cb353a6",
+    "employeeId": "GJ678906",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "79caa0d6-e180-4f71-83a1-1a9bf66be9b0",
+    "employeeId": "GJ678906",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'AD'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6a466187-7ec6-44b3-862e-17140a62409f",
+    "employeeId": "GJ678906",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "14a9c380-ec85-46ba-bb3f-bf7888a8cb1d",
+    "employeeId": "GJ678907",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "dece69ce-84ef-4f80-805a-d7c7b070f22e",
+    "employeeId": "GJ678907",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "180362f4-7e7d-4af8-ba9d-d327e8da2b7d",
+    "employeeId": "GJ678907",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'ABD'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "73c428be-b39c-42d5-b413-d2051f3efd93",
+    "employeeId": "GJ678907",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0af232f5-d082-4645-9fa3-d24d77559816",
+    "employeeId": "GJ678907",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'D'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "eb7b0524-574d-47be-aa6a-9088723ee37a",
+    "employeeId": "GJ678908",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工（）接受政府官员或外部专家提供的礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "接受外部招待相关政策",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：接受外部招待相关政策",
+      "content": "考点：接受外部招待相关政策\n\nGSK员工不得接受政府官员或外部专家提供的招待或娱乐款待，例如：不得接受EE/GO在外部用餐时自带的酒。若拒绝EE/GO不合适或不切实际，在极少数情况下，需根据公司要求及时完成报备流程。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6d48a9a3-228f-444e-89d9-df2785768c68",
+    "employeeId": "GJ678908",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部商务用餐若因例外情况超出300元限制，则员工须提供正当的理由并获得（）特批。酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得（）的特批。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "各种特批的权限",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：各种特批的权限",
+      "content": "考点：各种特批的权限\n\nB选项正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "777207e0-74c2-4ac8-9eb1-22d7453c43d6",
+    "employeeId": "GJ678908",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "22f997b6-f27e-4eaf-aeaf-1e4d41231b93",
+    "employeeId": "GJ678908",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'禁止向医疗卫生专业人士提供个人服务，包括任何与医疗卫生专业人士的职业无关、仅医疗卫生专业人士获益的服务。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "A是对的",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8be4596d-f4c3-420c-8865-06b8f9452a97",
+    "employeeId": "GJ678908",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'D'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f4d29b2c-8c7f-48d7-a609-2ce902e3f115",
+    "employeeId": "GJ678909",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些选项不适合作为外部用餐的招待场所？' 回答错误。您的答案是 'ABC'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "GHE 招待场所",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE 招待场所",
+      "content": "A、B、C、D选项均带有娱乐、休闲或非正式属性，均不符合合规要求",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "92a5f2c9-2d44-4185-9b35-2a15fa42d123",
+    "employeeId": "GJ678909",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f17145f8-f57a-49b6-a4ac-7931ed4f9e57",
+    "employeeId": "GJ678909",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'BCD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0e29f06b-7b25-443f-9ab6-f45f19ef8c4e",
+    "employeeId": "GJ678909",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在自办会/独立会中，以下哪些行为存在问题？' 回答错误。您的答案是 'ABC'，正确答案应该是 'AB'。",
+    "knowledgePoint": "自办会注意事项",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会注意事项",
+      "content": "A选项的行为存在问题，不应为HCP家属提供随会招待；\nB选项的行为存在问题，不能为没参会的人员提供随会招待； \nC选项的行为正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "63ed18a0-f5f9-4230-8864-36e2b1c5ce5a",
+    "employeeId": "GJ678910",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f028ee46-9e10-40d6-b3f0-fbe3a3b2e866",
+    "employeeId": "GJ678910",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1b694018-f62a-4bb8-adcb-803e90d5a2d0",
+    "employeeId": "GJ678910",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4feded26-3bf7-4893-a73f-b330e240de13",
+    "employeeId": "GJ678910",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d7d2e723-a50a-4ac8-8860-8e1e7121ddd8",
+    "employeeId": "GJ678910",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "5ec8f9f7-9430-4a6b-a718-43c271ea476d",
+    "employeeId": "GJ678911",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'BC'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "7b6d6d38-dd7b-49a0-badf-8520faa698d7",
+    "employeeId": "GJ678911",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选择需要员工向公司申报利益冲突的情形：' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ABD'。",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突/COI",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：员工个人利益冲突",
+      "content": "考点：员工个人利益冲突\n\nA选项正确；该员工在由GSK赞助的学会或HCO中任职，存在潜在的利益冲突，可能违反ABAC原则。\nB选项正确；该员工与实际影响（或被认为可影响）GSK业务的政府机构员工的个人关系可能会造成利益冲突。\nC选项错误；该员工行为与GSK工作无关且没有占用工作时间，不会产生任何实质性的或潜在的利益冲突。\nD选项正确。该员工与GSK潜在供应商负责人的个人关系可能会造成利益冲突。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4c2b55ad-820d-4942-a19b-b3b884045afb",
+    "employeeId": "GJ678911",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'B'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1e818088-9647-4890-8f36-2286d07cde20",
+    "employeeId": "GJ678912",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些选项不适合作为外部用餐的招待场所？' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "GHE 招待场所",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE 招待场所",
+      "content": "A、B、C、D选项均带有娱乐、休闲或非正式属性，均不符合合规要求",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b2f8497b-ac82-4fee-b3c6-988560354634",
+    "employeeId": "GJ678912",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "c1ca7c61-4313-47ba-90e1-220646c805bd",
+    "employeeId": "GJ678912",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选择需要员工向公司申报利益冲突的情形：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABD'。",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突/COI",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：员工个人利益冲突",
+      "content": "考点：员工个人利益冲突\n\nA选项正确；该员工在由GSK赞助的学会或HCO中任职，存在潜在的利益冲突，可能违反ABAC原则。\nB选项正确；该员工与实际影响（或被认为可影响）GSK业务的政府机构员工的个人关系可能会造成利益冲突。\nC选项错误；该员工行为与GSK工作无关且没有占用工作时间，不会产生任何实质性的或潜在的利益冲突。\nD选项正确。该员工与GSK潜在供应商负责人的个人关系可能会造成利益冲突。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "09b9842f-3579-4cc8-a279-96fd79f5bca2",
+    "employeeId": "GJ678912",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "cadc723c-4943-44e6-bc8a-2e66a97e7694",
+    "employeeId": "GJ678912",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1e329244-df13-4a8f-8456-9a63b6c34ea6",
+    "employeeId": "GJ678913",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f5b2d74c-1d68-49ef-b147-9609f572f9e3",
+    "employeeId": "GJ678913",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "2f567557-52dd-4725-81e3-4907c470a85e",
+    "employeeId": "GJ678914",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f2761c8b-ab02-4bd5-bb4b-a27607777982",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'通常情况下，在推广型赞助会的专题会中，业务团队可以参加专题会学习疾病/产品相关内容。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "通常情况下是可以的，但需注意个别例外情形（如，Vx涉及POV参会者）。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "61c54eda-fcb5-4e23-be91-17a3e591e87e",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "39b8a40e-ef07-4d6a-848f-b0ab8277fada",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e325a575-c920-4160-9a2a-d17406efd9bf",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'CD'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "43b88732-425b-483a-b189-57042b6cffda",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e1a84c48-d6e7-4b43-a904-020b8e2ebc23",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "41773485-ee17-4057-a84e-85aa82609e8d",
+    "employeeId": "GJ678915",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d228c7d1-856a-48db-8912-4029f8e44ae1",
+    "employeeId": "GJ678916",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'ABC'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ab259873-d41c-4793-9596-31c4f49fd6c4",
+    "employeeId": "GJ678916",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f4f12163-6ee1-41db-a371-a7529ab40751",
+    "employeeId": "GJ678916",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部用餐中，所有食物包括酒水饮料必须当场购买和享用，并开在同一张发票中。（注：在业务团队中，外部商务用餐目前仅可由一线经理及以上的人员发起。）' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "外部招待的目的与原则",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：外部招待的目的与原则",
+      "content": "考点：外部招待的目的与原则\n\nA选项正确。所有食物包括酒水饮料必须当场购买和享用，并开在同一张发票中。若食物或酒水（包括风俗食品如粽子和月饼、酒类、蛋糕、巧克力等）被带走消费，即视作私人礼品，是不允许的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "951a06b6-d96a-4614-b84a-c4dfa9a83604",
+    "employeeId": "GJ678916",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'B'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ae3b05fc-7798-458c-8c0d-af17729b30e2",
+    "employeeId": "GJ678916",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'CD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e557e92a-dcd8-481b-8930-6115c7e7f4af",
+    "employeeId": "GJ678917",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8eb71fcd-9155-430e-9c03-5c041e4ee83e",
+    "employeeId": "GJ678917",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3c8dc9f3-d238-43a4-be5c-88709773febf",
+    "employeeId": "GJ678917",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'A'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "783663db-7eaa-4060-9fdc-bf75cf2f47a3",
+    "employeeId": "GJ678917",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在自办会/独立会中，以下哪些行为存在问题？' 回答错误。您的答案是 'C'，正确答案应该是 'AB'。",
+    "knowledgePoint": "自办会注意事项",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会注意事项",
+      "content": "A选项的行为存在问题，不应为HCP家属提供随会招待；\nB选项的行为存在问题，不能为没参会的人员提供随会招待； \nC选项的行为正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "61b32b93-86ac-4fc5-921e-bdc6922d5d0a",
+    "employeeId": "GJ678918",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "320789cc-495a-44fd-a1df-47a504df594d",
+    "employeeId": "GJ678918",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部商务用餐若因例外情况超出300元限制，则员工须提供正当的理由并获得（）特批。酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得（）的特批。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "各种特批的权限",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：各种特批的权限",
+      "content": "考点：各种特批的权限\n\nB选项正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1c92887c-6579-4e24-b4f8-058ec54761f3",
+    "employeeId": "GJ678918",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "5a45fcb4-9c9f-439b-b3f6-0181c1158824",
+    "employeeId": "GJ678918",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8d0383c2-da92-4a92-b024-40eae66fbd18",
+    "employeeId": "GJ678918",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'禁止向医疗卫生专业人士提供个人服务，包括任何与医疗卫生专业人士的职业无关、仅医疗卫生专业人士获益的服务。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "A是对的",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d3b3ff92-1b65-4446-a6ed-32ec86b77e28",
+    "employeeId": "GJ678919",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4fb28c84-5a01-453c-a04b-ee9372ddd47b",
+    "employeeId": "GJ678919",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8e72ff56-08d7-422d-9a79-54629f684ab2",
+    "employeeId": "GJ678919",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'AD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e49ed722-037b-40c3-ba4b-3837aeb5a580",
+    "employeeId": "GJ678920",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "79982c8f-3c6c-4eb9-9292-ecbb159dcbd3",
+    "employeeId": "GJ678921",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a4b68adf-327f-4c78-a7f5-fd85cee29f30",
+    "employeeId": "GJ678921",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'B'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "7e415076-59de-4bcb-a17d-3c66fcf7f798",
+    "employeeId": "GJ678921",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6250b146-73d2-4604-acce-154ded0dd175",
+    "employeeId": "GJ678921",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'ABCD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b81f4636-64af-48cc-b285-385aaf07c4e3",
+    "employeeId": "GJ678922",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部商务用餐若因例外情况超出300元限制，则员工须提供正当的理由并获得（）特批。酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得（）的特批。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "各种特批的权限",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：各种特批的权限",
+      "content": "考点：各种特批的权限\n\nB选项正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "51807895-9f00-4bb1-9866-9e849e533d93",
+    "employeeId": "GJ678922",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b62978d1-57f4-4c07-bd91-7fa270d22afd",
+    "employeeId": "GJ678922",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "2e18505e-6785-4c87-9d2b-1b4e0f273f6e",
+    "employeeId": "GJ678923",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8d0d1fc8-c4f6-4f0f-b59c-ae5e5b937233",
+    "employeeId": "GJ678923",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "9a0c4c9a-888b-451b-9227-9ac68e0c3d50",
+    "employeeId": "GJ678923",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'ACD'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f4e68979-b8f4-445c-8831-2c7d557d9d3b",
+    "employeeId": "GJ678923",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'BCD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "9693c779-8902-4ddd-97b4-bc8bed8a4a40",
+    "employeeId": "GJ678924",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "7a4b4161-575e-4acf-8424-d315106733c1",
+    "employeeId": "GJ678924",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "9b095686-91ce-449f-ad20-0e0c290822bb",
+    "employeeId": "GJ678924",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "849cc978-d9cc-4e11-8952-0e1c8ac56184",
+    "employeeId": "GJ678924",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'D'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "cd9fdc15-d365-4899-8018-ddf8c9c57505",
+    "employeeId": "GJ678924",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e403de88-9fc0-4962-bd0d-fa419940b71b",
+    "employeeId": "GJ678925",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8728acfa-4895-47cb-8ffd-bc63d6e55e33",
+    "employeeId": "GJ678925",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0cc82d1f-7bf1-469c-8297-d1fd98b03adc",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d7addc29-0c4f-416a-9c1a-d860f71850fe",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'BCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1e266987-5415-4179-ba06-8e6e9041f457",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'CD'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "569ae58e-0d81-4b4e-a553-42e834766524",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "c1fd49f1-7f7a-45b9-abb4-8f7396fd64ad",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8075942e-2ff3-4fd0-99bc-1f8e48e67275",
+    "employeeId": "GJ678926",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'BCD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "fba5523e-d9a5-44da-82b9-65d3602cfea9",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'ABC'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0e9a1277-8fd0-478b-9059-72e8eed59868",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f6bc602c-130e-4a0e-8fd3-40b8b571d4b3",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3616dc51-6100-4926-92b2-6041d5b04225",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "5f0b0d21-9027-4103-9a36-e89c887bd11d",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'ABCD'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b8125019-c64b-4b06-bbda-f5cb1396abbd",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f51e1321-fe83-40d9-8b2f-187dbdd00a28",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b1e109de-3924-4523-9041-82ec24c493f0",
+    "employeeId": "GJ678927",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'ABC'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bea1dc5d-9d7a-42b9-944d-dd12f8a21f09",
+    "employeeId": "GJ678928",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选择需要员工向公司申报利益冲突的情形：' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABD'。",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突/COI",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：员工个人利益冲突",
+      "content": "考点：员工个人利益冲突\n\nA选项正确；该员工在由GSK赞助的学会或HCO中任职，存在潜在的利益冲突，可能违反ABAC原则。\nB选项正确；该员工与实际影响（或被认为可影响）GSK业务的政府机构员工的个人关系可能会造成利益冲突。\nC选项错误；该员工行为与GSK工作无关且没有占用工作时间，不会产生任何实质性的或潜在的利益冲突。\nD选项正确。该员工与GSK潜在供应商负责人的个人关系可能会造成利益冲突。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "c013db8e-0c3b-44e9-af8c-dbd1d673d135",
+    "employeeId": "GJ678928",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "136ba5be-f5e9-47c2-8d12-48d0ab2baddb",
+    "employeeId": "GJ678928",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'ACD'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "243cb581-bc4f-47f3-99a2-a2658a48d644",
+    "employeeId": "GJ678929",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ac7e3537-01ea-479b-b809-e5d37b3730a1",
+    "employeeId": "GJ678929",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'通常情况下，在推广型赞助会的专题会中，业务团队可以参加专题会学习疾病/产品相关内容。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "通常情况下是可以的，但需注意个别例外情形（如，Vx涉及POV参会者）。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "52f04b5e-1209-48b0-883d-05519adfceca",
+    "employeeId": "GJ678929",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于医学业务协作职责分工说法正确的是：' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "医学业务协作边界的原则",
+    "trainingTheme": "医学/业务合作界限",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：医学业务协作边界的原则",
+      "content": "考点：医学业务协作边界的原则\n\nA选项正确；\nB选项正确；\nC选项正确；医药代表仅做引荐，并在双方开展学术沟通或交流前离开。\nD选项正确。\n\n每个职能部门都应该保持独立和自主，并可以自由地为他们负责的活动做出决定。对违反业务部门和医学部活动恰当区隔边界的行为零容忍。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "99db50e3-b6ff-42c4-9fae-ecc8e8a45986",
+    "employeeId": "GJ678929",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'AB'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0b53390d-9712-4a51-8a19-d16b58a5a1f1",
+    "employeeId": "GJ678930",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6c789da7-73da-4193-b0fe-f210be11303a",
+    "employeeId": "GJ678931",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "250e4358-1381-4457-b7e9-0cf6c6dbb798",
+    "employeeId": "GJ678931",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'A患者需要使用的药品在W市的医院都没有库存了，但在Y市的医院还有库存。此时，作为医药代表，最正确的做法是：' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：不当患者接触的行为",
+      "content": "帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触；不得直接接触患者。\n另外，从风险角度而言，医药代表并非医疗专业人员，无法确保提供准确的医疗建议，直接接触患者可能会给患者带来安全隐患。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ecd0f0d6-a971-4167-9af9-786788f0cc5c",
+    "employeeId": "GJ678931",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "23515f05-3fc3-4117-8552-cf10229cacaf",
+    "employeeId": "GJ678932",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4c4cf943-ff86-4c9c-8a02-4406857fcf52",
+    "employeeId": "GJ678932",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'AD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1feb9dd8-cf12-4e6c-b8c7-f9778713d798",
+    "employeeId": "GJ678932",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e0b3c82c-3820-45d5-9079-ddde1582babc",
+    "employeeId": "GJ678932",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'CD'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d9437921-2a17-43b6-8311-29bad873e13f",
+    "employeeId": "GJ678933",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些选项不适合作为外部用餐的招待场所？' 回答错误。您的答案是 'BC'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "GHE 招待场所",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE 招待场所",
+      "content": "A、B、C、D选项均带有娱乐、休闲或非正式属性，均不符合合规要求",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d20d0deb-9979-42a3-9c50-7561de758558",
+    "employeeId": "GJ678933",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ec34de43-0e4f-4f85-8b59-442c29a9f721",
+    "employeeId": "GJ678933",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "f57b6380-35e4-484b-84ce-c47e40909f71",
+    "employeeId": "GJ678933",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'B'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3d5067cb-fa98-48c9-bbca-50159ad71dd0",
+    "employeeId": "GJ678933",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'当以GSK员工身份行事时，允许自费（即不向公司报销）向外部人士、政府官员、医疗保健专业人士和其他医疗保健人员赠送低价值礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "不论是否自费，都禁止向外部人士/GO/EE提供礼品。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "048b67f4-7be6-4e60-bd41-593fe5129058",
+    "employeeId": "GJ678934",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'通常情况下，在推广型赞助会的专题会中，业务团队可以参加专题会学习疾病/产品相关内容。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "通常情况下是可以的，但需注意个别例外情形（如，Vx涉及POV参会者）。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a6db81de-487b-440a-baee-f91bd18581b5",
+    "employeeId": "GJ678934",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选择需要员工向公司申报利益冲突的情形：' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ABD'。",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突/COI",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：员工个人利益冲突",
+      "content": "考点：员工个人利益冲突\n\nA选项正确；该员工在由GSK赞助的学会或HCO中任职，存在潜在的利益冲突，可能违反ABAC原则。\nB选项正确；该员工与实际影响（或被认为可影响）GSK业务的政府机构员工的个人关系可能会造成利益冲突。\nC选项错误；该员工行为与GSK工作无关且没有占用工作时间，不会产生任何实质性的或潜在的利益冲突。\nD选项正确。该员工与GSK潜在供应商负责人的个人关系可能会造成利益冲突。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "902fc62e-ec19-4cb2-9661-eb83cb2316cb",
+    "employeeId": "GJ678934",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1ada3957-180a-492a-91b3-f735591ecb71",
+    "employeeId": "GJ678934",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'禁止向医疗卫生专业人士提供个人服务，包括任何与医疗卫生专业人士的职业无关、仅医疗卫生专业人士获益的服务。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "A是对的",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "fd4caca2-007d-46d9-8d0d-44568f8f25fd",
+    "employeeId": "GJ678934",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在自办会/独立会中，以下哪些行为存在问题？' 回答错误。您的答案是 'ABC'，正确答案应该是 'AB'。",
+    "knowledgePoint": "自办会注意事项",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会注意事项",
+      "content": "A选项的行为存在问题，不应为HCP家属提供随会招待；\nB选项的行为存在问题，不能为没参会的人员提供随会招待； \nC选项的行为正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "2d2a03da-416d-409e-9b6b-1c2170811b3a",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'BCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a87cce16-1178-4470-a423-26388c013175",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "72ce2eee-2582-4361-a1bb-d44c2a10fd36",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0e2b2db3-b219-425a-8b52-8ba0049e1c80",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "962dcc9b-9c4e-4926-98cf-7fe822e785c5",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'D'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bd02562f-84be-4645-a6fb-315ab99bd4e7",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'公司不允许医药代表收集任何新患者或老患者数据' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "业务数据收集",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：患者信息收集",
+      "content": "A选项正确，禁止收集患者的任何个人信息。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "54bd5b53-2604-47f4-866a-6d2b3d52a1ec",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'ABD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "de2a9c71-f3a0-416c-a365-74efd8216df8",
+    "employeeId": "GJ678935",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在自办会/独立会中，以下哪些行为存在问题？' 回答错误。您的答案是 'ABC'，正确答案应该是 'AB'。",
+    "knowledgePoint": "自办会注意事项",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会注意事项",
+      "content": "A选项的行为存在问题，不应为HCP家属提供随会招待；\nB选项的行为存在问题，不能为没参会的人员提供随会招待； \nC选项的行为正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8306066d-1557-46f2-9d5c-c9e73309068a",
+    "employeeId": "GJ678936",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于日常拜访，请选择正确的描述：' 回答错误。您的答案是 'B'，正确答案应该是 'C'。",
+    "knowledgePoint": "日常拜访中关于小食的要求",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访中关于小食的要求",
+      "content": "考点：日常拜访\n\nC选项正确。医药代表拜访中的Dos&Don’ts：禁止任何直接或间接的价值转移及私人服务，无论是否可以用金钱来衡量，例如拜访时提供咖啡小食或开车接送HCP等。\n\n【参考信息】\n外部商务用餐（包括通过T&E，Gmeal或会议场景下发生的各类外部用餐）的人均实际发生费用不得超过300元每人每餐（包括食物、饮料、酒类、餐厅服务费和税费，不包括Gmeal供应商的服务费与税费）。若因例外情况超出300元限制，则员工须提供正当的理由并获得直线经理及GM或同等级别的LT成员的特批。\n酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得BU head或同等级别的LT成员的特批。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "6dd5b96f-54bf-4234-940e-a47ebc5a0568",
+    "employeeId": "GJ678936",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部商务用餐若因例外情况超出300元限制，则员工须提供正当的理由并获得（）特批。酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得（）的特批。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "各种特批的权限",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：各种特批的权限",
+      "content": "考点：各种特批的权限\n\nB选项正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "525c7328-7e71-45f9-9a5c-eff42b81ca62",
+    "employeeId": "GJ678936",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'禁止向医疗卫生专业人士提供个人服务，包括任何与医疗卫生专业人士的职业无关、仅医疗卫生专业人士获益的服务。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：向外部人士提供礼品或服务",
+      "content": "A是对的",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "4f2b8c39-e881-4b7f-a2bf-daec3a611055",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "922d90e8-2f55-4b37-bd0d-7bcfd0fbe457",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工（）接受政府官员或外部专家提供的礼品。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "接受外部招待相关政策",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：接受外部招待相关政策",
+      "content": "考点：接受外部招待相关政策\n\nGSK员工不得接受政府官员或外部专家提供的招待或娱乐款待，例如：不得接受EE/GO在外部用餐时自带的酒。若拒绝EE/GO不合适或不切实际，在极少数情况下，需根据公司要求及时完成报备流程。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "060a4cf6-2650-4278-a417-55f34ec1d0c1",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'外部商务用餐若因例外情况超出300元限制，则员工须提供正当的理由并获得（）特批。酒类费用不得超过餐费实际发生总金额的20%，若因例外情况超出20%的限制，则员工须提供正当的理由并获得（）的特批。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "各种特批的权限",
+    "trainingTheme": "外部用餐/Gmeal/商务用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：各种特批的权限",
+      "content": "考点：各种特批的权限\n\nB选项正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8b6c1be2-1437-4a3c-b9df-c9ce804798cf",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'B'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "efe340c2-4193-4908-8afc-d16833724d3b",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'A'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3d64d5c4-8b33-4398-98ab-c2193b4ae6ab",
+    "employeeId": "GJ678937",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在自办会/独立会中，以下哪些行为存在问题？' 回答错误。您的答案是 'ABC'，正确答案应该是 'AB'。",
+    "knowledgePoint": "自办会注意事项",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会注意事项",
+      "content": "A选项的行为存在问题，不应为HCP家属提供随会招待；\nB选项的行为存在问题，不能为没参会的人员提供随会招待； \nC选项的行为正确。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "be61f833-4816-4597-bf38-4bbabd37b2ca",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下关于自办会的描述，请选择正确的选项。' 回答错误。您的答案是 'BCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "自办会的目的与原则",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的与原则",
+      "content": "A项正确，业务可根据HCP的专业认知和讲者标准向市场部提名讲者，体现了流程合规性。\nB项错误，自办会的目的是为参会者提供科学、医学或教育信息，而非“影响讲者”。\nC项正确，应避免参会者不合理、不必要地重复参加内容相同的会议，防止资源浪费和合规风险。\nD项正确，参会者应有真实、独立的学习需求，确保会议的专业性和合规性。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "984a91be-c26f-4acb-bf6d-e99001c143e4",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'赞助会中允许向GSK卫星会参会者提供后勤支持如餐饮交通等。' 回答错误。您的答案是 'A'，正确答案应该是 'B'。",
+    "knowledgePoint": "赞助活动的目的与原则",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：赞助活动的目的与原则",
+      "content": "考点：赞助活动的目的与原则\n\nA选项错误；\nB选项正确。禁止影响或涉及协助HCO组织学术活动。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bce8b14d-7541-4e3e-83bb-721326495d3e",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在日常拜访或线上Wecom互动中，若HCP询问涉及在中国尚未批准的产品，适应症，用法用量或者数据，业务人员应当转交医学部来负责后续的沟通和/或答复。 ' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "Off-label风险的处理原则",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：Off-label风险的处理原则",
+      "content": "考点：Off-label风险的处理原则\n\n若业务人员在场或参与涉及与HCP沟通在中国尚未批准的产品、适应症、用法用量或者数据等话题，可能会被外界认为存在超适应症推广。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3c63b544-0f9e-4117-9044-c74055b4d124",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选择需要员工向公司申报利益冲突的情形：' 回答错误。您的答案是 'BD'，正确答案应该是 'ABD'。",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突/COI",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：员工个人利益冲突",
+      "content": "考点：员工个人利益冲突\n\nA选项正确；该员工在由GSK赞助的学会或HCO中任职，存在潜在的利益冲突，可能违反ABAC原则。\nB选项正确；该员工与实际影响（或被认为可影响）GSK业务的政府机构员工的个人关系可能会造成利益冲突。\nC选项错误；该员工行为与GSK工作无关且没有占用工作时间，不会产生任何实质性的或潜在的利益冲突。\nD选项正确。该员工与GSK潜在供应商负责人的个人关系可能会造成利益冲突。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e182384a-b81c-4f58-bd80-fbacbc244b74",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'关于自办会的办会地点，以下哪些选项是不恰当的？' 回答错误。您的答案是 'CD'，正确答案应该是 'AC'。",
+    "knowledgePoint": "自办会地点合理性",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会地点合理性",
+      "content": "考点：自办会在景区\n\nA选项不恰当；安排不合理的会议地点（如旅游景点、娱乐、体育、休闲或度假设施和场所等）\nC选项不恰当；会议举办地点应是大多数参会者的所在地，以便最大限度地减少大多数参会者的差旅要求。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "cc5a338f-5887-4e69-9e20-c1e77e834373",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'自办会/独立会的目的是为HCP提供科学、医学或教育信息，其中可以包括GSK中国产品信息。' 回答错误。您的答案是 'B'，正确答案应该是 'A'。",
+    "knowledgePoint": "自办会的目的",
+    "trainingTheme": "自办会/独立会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：自办会的目的",
+      "content": "自办会/独办会的目的。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "34b6d1f2-7ab1-4d23-bc41-ca78bed037a5",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'请选出以下BP（业务计划）中存在的违规描述。' 回答错误。您的答案是 'AC'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "业务汇报中的禁止事项",
+    "trainingTheme": "业务汇报",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：业务汇报中的禁止事项",
+      "content": "A选项违规，日常接送属于私人服务行为，禁止提供任何形式的利益输送，不论是否可以用金钱计量；\nB选项违规，盯诊和扫床是禁止行为，存在统方及不当接触患者的风险；\nC选项违规，试图通过牵线搭建赞助平台，违反了公司关于赞助会议的原则：GSK不参与第三方赞助会的前期决策与组织安排。业务人员若参与其中，难以与自办会议实质区分，极有可能导致潜在利益冲突和贿赂风险。特定费用与处方、销量挂钩的趋势会增加，相应的贿赂风险也会随之增加；\nD选项违规，帮助患者拿药的行为触及患者禁区，可能会导致与患者的不当接触。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "de6d5881-1fc4-49ba-ad99-13d7a37f7c11",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'D'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d374233d-b014-468f-a0ca-91665ffa7225",
+    "employeeId": "GJ678938",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "500d8b79-cca9-40cd-911c-047586e8652e",
+    "employeeId": "GJ678939",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'GSK员工不得接受外部专家/政府官员（EE/GO）提供的_____.' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "日常拜访的禁区",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：日常拜访的禁区",
+      "content": "员工不得接受外部专家/政府官员提供的礼品、招待和娱乐，防止利益冲突和合规风险。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "c700f63c-e09d-456d-b3bf-dc10d891e792",
+    "employeeId": "GJ678939",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'根据公司的礼品招待政策，以下哪些选项不适合作为会议用餐（如：科室会，自办会等）的餐品？' 回答错误。您的答案是 'ABCD'，正确答案应该是 'ACD'。",
+    "knowledgePoint": "GHE HT点餐",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：GHE HT点餐",
+      "content": "水果礼盒、含免费赠品的儿童套餐、整只蛋糕等带有礼品性质或可被视为礼品的餐品均不合规，咖啡面包套餐为普通餐食可用。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bc334b53-1a3f-4163-90ce-a39f85159695",
+    "employeeId": "GJ678939",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'在科室会中，以下做法错误的是：' 回答错误。您的答案是 'D'，正确答案应该是 'CD'。",
+    "knowledgePoint": "科室会拍照注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会拍照注意事项",
+      "content": "C选项错误，院内会应由院内会发起者作为讲者，禁止邀请外部专家作为付费或免费讲者； \nD选项错误，会议照片必须真实，可能导致后续调查及纪律处分的行为包括照片造假。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "d32a1459-0e61-407d-8e7f-fe4ff6ca36db",
+    "employeeId": "GJ678939",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AC'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "2e1b8e65-b1c9-4ea8-a510-cd68c9b711d8",
+    "employeeId": "GJ678939",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'代表科室会订餐，科室会共有4位HCP参加。以下哪些选项存在科室会不当餐食？' 回答错误。您的答案是 'ABC'，正确答案应该是 'BC'。",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会订餐注意事项",
+      "content": "A-4个水果杯（量，餐品品类，和包装性质都没有问题）B-整只蛋糕-餐品品类有礼品性。C-4箱牛奶-量不合理 D-4杯咖啡",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bff3e192-e8ab-44f4-a3ed-79d0a2b9aa88",
+    "employeeId": "GJ678940",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'下列选项中，请选择一线业务/Field Force在赞助会议中允许开展的事项：' 回答错误。您的答案是 'BCD'，正确答案应该是 'ABCD'。",
+    "knowledgePoint": "一线业务在赞助会中的执行边界。",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：一线业务在赞助会中的执行边界。",
+      "content": "考点：一线业务在赞助会中的执行边界。\n\nABCD选项的行为均正确，HCO Sponsorship (including 专题会) Meeting Dos & Don’ts。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "284d5765-10a2-418c-ab9e-c1d5679bbd91",
+    "employeeId": "GJ678940",
+    "scenario": "合规考试",
+    "errorDescription": "在合规考试中，题目：'以下哪些行为不符合科室会要求？\n' 回答错误。您的答案是 'AB'，正确答案应该是 'ABC'。",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/HT/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "合规要点：科室会组织与举办注意事项",
+      "content": "A选项错误，在公共区域角落召开会议，无法保证会议效果，也无法有效保证参会人员均为HCP。科室会应在医院内或者疫苗接种点与医疗保健专业人员（HCP）进行科学交流和学术推广，非HCP应禁止参会。",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=medical%20compliance%20training%20card&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "91aa6c7b-0d30-44c6-be55-f2c9eff52329",
+    "employeeId": "GJ678902",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：计划付费讲者与实际不一致",
+    "knowledgePoint": "赞助会计划讲者变更",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会计划讲者变更",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "21d278b4-23ad-4f99-bde8-d28532520fea",
+    "employeeId": "GJ678902",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：付费讲者与计划讲者不一致，且未申请变更讲者",
+    "knowledgePoint": "赞助会计划讲者变更",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会计划讲者变更",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "5a773c81-e223-472d-8061-814749d09698",
+    "employeeId": "GJ678903",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：参会客户变动率达50%",
+    "knowledgePoint": "赞助会计划讲者变更",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会计划讲者变更",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a6e34397-8c6b-4589-8358-634ed560e387",
+    "employeeId": "GJ678903",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：三单金额不一致",
+    "knowledgePoint": "费用真实性",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：费用真实性",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "eb88f65d-9063-485e-8c71-41a62f900ef7",
+    "employeeId": "GJ678903",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：实际未开展会议",
+    "knowledgePoint": "会议真实性",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：会议真实性",
+      "content": "零容忍",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "dc13b833-92ba-40e9-b3f2-ebf3828eb385",
+    "employeeId": "GJ678903",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：三单金额不一致",
+    "knowledgePoint": "费用真实性",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：费用真实性",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "ad072871-d39d-4a32-a779-8187286b4cfa",
+    "employeeId": "GJ678904",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：卫星会参会者将到现场的打车票交给GSK员工请其帮忙报销",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：向外部人士提供礼品或服务",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "bdabdc4b-df6c-446a-af75-e6a6263c72f5",
+    "employeeId": "GJ678904",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：对卫星会参会者的打车费用进行报销",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：向外部人士提供礼品或服务",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "e0f654f4-ff34-4589-a386-f757e9691216",
+    "employeeId": "GJ678904",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：Operation gap05: 审计时发现招商函实际上是由公司业务人员代替HCO草拟的",
+    "knowledgePoint": "赞助会中的业务界限",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会中的业务界限",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a005ca98-4a9b-437e-8d8c-4f7531f90322",
+    "employeeId": "GJ678904",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：自办会讲题与计划讲题不一致",
+    "knowledgePoint": "自办会计划讲题变更",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：自办会计划讲题变更",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "adcb24fe-43f5-4b33-843d-cef6a29f82b6",
+    "employeeId": "GJ678904",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：提供的会议支持性文件中显示计划讲题不一致，且未传达任何科学、医学或教育信息",
+    "knowledgePoint": "会议支持性",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：会议支持性",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "be83e2f0-8db5-4d1e-9c85-de3bf449e275",
+    "employeeId": "GJ678906",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：人均用餐费用超过300/人",
+    "knowledgePoint": "用餐费用标准",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：用餐费用标准",
+      "content": "会后招待：细节中的风险信号",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "208c5a36-205b-4de3-9d6f-9335c7af0953",
+    "employeeId": "GJ678906",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：卫星会参会者将到现场的打车票交给GSK员工请其帮忙报销",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：向外部人士提供礼品或服务",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "44b59f11-f7d1-42ce-b50e-47b217b00596",
+    "employeeId": "GJ678906",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：对卫星会参会者的打车费用进行报销",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：向外部人士提供礼品或服务",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "be851ead-ba3f-42e7-877f-a834b4379b24",
+    "employeeId": "GJ678907",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：Operation gap06: 不当收集患者信息",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：患者信息收集",
+      "content": "患者接触常见雷区",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "636180fe-af28-4942-84b9-f417ae835109",
+    "employeeId": "GJ678908",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：用餐标准超过人均标准",
+    "knowledgePoint": "用餐费用标准",
+    "trainingTheme": "外部用餐",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：用餐费用标准",
+      "content": "Gmeal 注意事项与外部用餐超标处理原则",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "27868339-b622-4583-a290-ea989f2056c0",
+    "employeeId": "GJ678909",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：人均用餐费用超过300/人",
+    "knowledgePoint": "用餐费用标准",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：用餐费用标准",
+      "content": "会后招待：细节中的风险信号",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "c7ca5213-1845-43b9-92b1-3ecb8b9b98aa",
+    "employeeId": "GJ678909",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：现场观察到存在业务人员向HCP提供礼品的情况",
+    "knowledgePoint": "向外部人士提供礼品或服务",
+    "trainingTheme": "礼品招待",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：向外部人士提供礼品或服务",
+      "content": "礼品相关政策要求",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "0824a683-8002-47c8-9a32-0c533b0caa24",
+    "employeeId": "GJ678910",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：讲课时长不满足计划时长",
+    "knowledgePoint": "自办会时长要求",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：自办会时长要求",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "cd6276d7-126b-41e2-97e1-f3e1a76a6dc9",
+    "employeeId": "GJ678910",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：讲课时长不满足计划时长",
+    "knowledgePoint": "自办会时长要求",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：自办会时长要求",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "28c01b44-d5b2-4539-a97a-ff0f5019f998",
+    "employeeId": "GJ678910",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：会场出现了小孩子，经核实为邀请HCP的女儿",
+    "knowledgePoint": "赞助会出现非HCP",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会出现非HCP",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "2f9fd023-0cb3-4f04-8b30-dca8a1eb4ccf",
+    "employeeId": "GJ678910",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：照片显示会场出现了小孩子，经核实为邀请HCP的女儿",
+    "knowledgePoint": "赞助会出现非HCP",
+    "trainingTheme": "赞助会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会出现非HCP",
+      "content": "HCO Sponsorship (including 专题会) Meeting Dos & Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "8a79814a-6ce1-4c57-92ee-8d715e18d35c",
+    "employeeId": "GJ678911",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：餐费超标",
+    "knowledgePoint": "用餐费用标准",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：用餐费用标准",
+      "content": "Gmeal 注意事项与外部用餐超标处理原则",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "df3a47b5-89ec-4c45-87b8-8858a856341d",
+    "employeeId": "GJ678912",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：Operation gap02: 审计时发现项目负责人在公司赞助的HCO中任职管委会委员",
+    "knowledgePoint": "员工个人利益冲突",
+    "trainingTheme": "利益冲突",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：员工个人利益冲突",
+      "content": "利益冲突/COI",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "a6385c4b-828a-4766-b351-b347823069a9",
+    "employeeId": "GJ678912",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：在门诊公共区域角落开展会议",
+    "knowledgePoint": "科室会组织与举办注意事项",
+    "trainingTheme": "科室会/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：科室会组织与举办注意事项",
+      "content": "科室会举办地点",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "437f51d8-981e-4c5f-ac9c-593280769598",
+    "employeeId": "GJ678912",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：订餐数量超过参会HCP数量",
+    "knowledgePoint": "科室会参会HCP人数注意事项",
+    "trainingTheme": "科室会/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：科室会参会HCP人数注意事项",
+      "content": "HT注意事项",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "63597dba-25f7-48f3-8023-77ac4746011c",
+    "employeeId": "GJ678917",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：有2位参会人为非HCP",
+    "knowledgePoint": "赞助会出现非HCP",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会出现非HCP",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "257d4342-e999-4733-96d2-d3bc6dccdd0c",
+    "employeeId": "GJ678922",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：Operation gap01: 不当收集患者信息",
+    "knowledgePoint": "患者信息收集",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：患者信息收集",
+      "content": "患者接触常见雷区",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "76248842-cbd2-4d9c-b900-e6662d619f98",
+    "employeeId": "GJ678931",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：Operation gap03: 关注患者药品可及性，跟进并协助取药",
+    "knowledgePoint": "不当患者接触的行为",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：不当患者接触的行为",
+      "content": "患者接触常见雷区",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "7e3d032e-1151-4c5c-b3c4-4987c5552bee",
+    "employeeId": "GJ678937",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：现场出现HCP家属，并于会后共同用餐",
+    "knowledgePoint": "赞助会出现非HCP",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：赞助会出现非HCP",
+      "content": "Standalone Meeting Dos and Don’ts",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "3025862b-4274-4ac0-86ff-39d9c9856b52",
+    "employeeId": "GJ678937",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：用餐人数超过计划参会人数",
+    "knowledgePoint": "自办会用餐要求",
+    "trainingTheme": "自办会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：自办会用餐要求",
+      "content": "会后招待：细节中的风险信号",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "33fc8402-8463-4bb4-8b39-b5dd3cce63d2",
+    "employeeId": "GJ678939",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：餐品中出现不当餐品（蛋糕）",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：科室会订餐注意事项",
+      "content": "HT注意事项",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "b72e7cf7-ccc8-4d40-a4fa-607e08a7ce7f",
+    "employeeId": "GJ678939",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：订餐时包含了不当餐品（蛋糕）",
+    "knowledgePoint": "科室会订餐注意事项",
+    "trainingTheme": "科室会/院内会",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：科室会订餐注意事项",
+      "content": "HT注意事项",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "91e5502d-f5ab-4bbe-b1ae-8b9aa34fa2e5",
+    "employeeId": "GJ678929",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：虚增菜品",
+    "knowledgePoint": "用餐真实性",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：用餐真实性",
+      "content": "Gmeal 注意事项与外部用餐超标处理原则",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "77c175be-453d-4850-970b-21745db790ad",
+    "employeeId": "GJ678934",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：调整酒水比例",
+    "knowledgePoint": "酒水比例",
+    "trainingTheme": "日常拜访",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：酒水比例",
+      "content": "Gmeal 注意事项与外部用餐超标处理原则",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  },
+  {
+    "id": "1c70013f-7f5c-4835-88fe-cbf25ace6c0f",
+    "employeeId": "GJ678931",
+    "scenario": "举办活动",
+    "errorDescription": "活动异常发现：业务人员参与到患教活动中直面患者解答问题，并记录参会者信息",
+    "knowledgePoint": "不当患者接触的行为-患教活动",
+    "trainingTheme": "患者接触",
+    "pushedAt": "2026-06-26 17:42:19",
+    "cardContent": {
+      "title": "活动合规：不当患者接触的行为-患教活动",
+      "content": "直接接触患者行为-案例说明",
+      "images": [
+        "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=pharmaceutical%20sales%20activity%20compliance&image_size=landscape_16_9"
+      ]
+    }
+  }
+]
