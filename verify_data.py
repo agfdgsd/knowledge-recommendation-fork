@@ -1,49 +1,49 @@
-import pandas as pd
+from __future__ import annotations
+
 import json
+from pathlib import Path
 
-def verify():
-    exam_path = '/Users/ammaralikhan/Documents/trae_projects/sales knowledge recommendation/合规考试结果与员工合规知识薄弱点分析.xlsx'
-    activity_path = '/Users/ammaralikhan/Documents/trae_projects/sales knowledge recommendation/模拟数据-活动-最新.xlsx'
-    json_path = '/Users/ammaralikhan/Documents/trae_projects/sales knowledge recommendation/src/data/mockData.json'
+import pandas as pd
 
-    with open(json_path, 'r', encoding='utf-8') as f:
-        mock_data = json.load(f)
+
+def verify() -> None:
+    project_root = Path(__file__).resolve().parent
+    json_path = project_root / "src" / "data" / "mockData.json"
+    exam_path = project_root / "合规考试结果与员工合规知识薄弱点分析.xlsx"
+    activity_path = project_root / "模拟数据-活动-最新.xlsx"
+
+    with json_path.open("r", encoding="utf-8") as handle:
+        mock_data = json.load(handle)
+
+    df_exam = pd.read_excel(exam_path, sheet_name="答题详情")
+    df_activity = pd.read_excel(activity_path, sheet_name="初步demo数据")
+
+    exam_count = sum(1 for item in mock_data if item.get("scenario") == "合规考试")
+    activity_count = sum(1 for item in mock_data if item.get("scenario") == "举办活动")
+
+    failed_exam = df_exam[pd.to_numeric(df_exam["得分"], errors="coerce").fillna(0) == 0]
+    anomalies = df_activity[df_activity["总结该场活动是否存在异常"] == "存在异常"]
 
     print(f"Total JSON records: {len(mock_data)}")
+    print(f"Exam records in JSON: {exam_count} / Failed exams in Excel: {len(failed_exam)}")
+    print(f"Activity records in JSON: {activity_count} / Anomalies in Excel: {len(anomalies)}")
 
-    # Check Exam Data consistency
-    df_exam = pd.read_excel(exam_path, sheet_name='答题详情')
-    failed_exam = df_exam[df_exam['得分'] == 0]
-    print(f"Excel Failed Exams: {len(failed_exam)}")
-    
-    # Check Activity Data consistency
-    df_activity = pd.read_excel(activity_path, sheet_name='初步demo数据')
-    anomalies = df_activity[df_activity['总结该场活动是否存在异常'] == '存在异常']
-    print(f"Excel Activity Anomalies: {len(anomalies)}")
+    sample_exam = next((item for item in mock_data if item.get("scenario") == "合规考试"), None)
+    if sample_exam:
+        print("\nSample Exam Card")
+        print(f"Employee: {sample_exam['employeeId']}")
+        print(f"Knowledge Point: {sample_exam['knowledgePoint']}")
+        print(f"Source Page: {sample_exam['cardContent'].get('sourcePage')}")
+        print(sample_exam['cardContent'].get("content", ""))
 
-    # Verify a few mappings
-    print("\nSample Verification (Exam):")
-    if len(mock_data) > 0:
-        sample = next((x for x in mock_data if x['scenario'] == '合规考试'), None)
-        if sample:
-            print(f"JSON: ID={sample['employeeId']}, Theme={sample['trainingTheme']}, KP={sample['knowledgePoint']}")
-            match = df_exam[(df_exam['员工ID'] == sample['employeeId']) & (df_exam['考点'] == sample['knowledgePoint'])]
-            print(f"Excel Match Found: {not match.empty}")
+    sample_activity = next((item for item in mock_data if item.get("scenario") == "举办活动"), None)
+    if sample_activity:
+        print("\nSample Activity Card")
+        print(f"Employee: {sample_activity['employeeId']}")
+        print(f"Knowledge Point: {sample_activity['knowledgePoint']}")
+        print(f"Source Page: {sample_activity['cardContent'].get('sourcePage')}")
+        print(sample_activity['cardContent'].get("content", ""))
 
-    print("\nSample Verification (Activity):")
-    sample_act = next((x for x in mock_data if x['scenario'] == '举办活动'), None)
-    if sample_act:
-        print(f"JSON: ID={sample_act['employeeId']}, Theme={sample_act['trainingTheme']}, KP={sample_act['knowledgePoint']}")
-        match_act = df_activity[df_activity['Mudid'] == sample_act['employeeId']]
-        print(f"Excel Match Found (by ID): {not match_act.empty}")
-
-    # Check unique User IDs
-    user_ids = sorted(list(set(x['employeeId'] for x in mock_data)))
-    print(f"\nUnique User IDs: {user_ids}")
-    
-    # Check Scenarios
-    scenarios = sorted(list(set(x['scenario'] for x in mock_data)))
-    print(f"Scenarios found: {scenarios}")
 
 if __name__ == "__main__":
     verify()

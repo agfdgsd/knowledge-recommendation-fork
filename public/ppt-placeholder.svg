@@ -1,0 +1,26 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="40" fill="url(#bg)"/>
+  <rect x="80" y="76" width="1120" height="568" rx="28" fill="white" fill-opacity="0.8" stroke="url(#stroke)" stroke-width="4" stroke-dasharray="16 12"/>
+  <rect x="148" y="144" width="338" height="210" rx="24" fill="#EEF2FF"/>
+  <rect x="548" y="144" width="584" height="40" rx="20" fill="#DBEAFE"/>
+  <rect x="548" y="208" width="456" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="548" y="256" width="508" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="548" y="304" width="420" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="148" y="392" width="984" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="148" y="440" width="896" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="148" y="488" width="720" height="28" rx="14" fill="#E2E8F0"/>
+  <text x="240" y="255" fill="#4F46E5" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="42" font-weight="700">PPT截图占位符</text>
+  <text x="548" y="372" fill="#334155" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600">此处后续替换为实际 PPT 页面截图</text>
+  <text x="548" y="412" fill="#475569" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="20">当前版本先展示文本卡片 + 占位图，满足 Demo 演示。</text>
+</svg>

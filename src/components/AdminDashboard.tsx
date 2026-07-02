@@ -1,18 +1,23 @@
-import React, { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { useStore, Recommendation } from '../store/useStore'
 import { Search, X, ChevronLeft, ChevronRight, ChevronDown, ShieldCheck } from 'lucide-react'
 import { clsx, type ClassValue } from 'clsx'
 import { twMerge } from 'tailwind-merge'
+import RecommendationEvidence from './RecommendationEvidence'
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+type SlideItem =
+  | { type: 'text'; title: string; content: string }
+  | { type: 'image'; src: string }
+
 const KnowledgeCardModal = ({ recommendation, onClose }: { recommendation: Recommendation; onClose: () => void }) => {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const slides = [
-    { type: 'text', title: recommendation.cardContent.title, content: recommendation.cardContent.content },
-    ...recommendation.cardContent.images.map(img => ({ type: 'image', src: img }))
+  const slides: SlideItem[] = [
+    { type: 'text' as const, title: recommendation.cardContent.title, content: recommendation.cardContent.content },
+    ...recommendation.cardContent.images.map(img => ({ type: 'image' as const, src: img }))
   ]
 
 
@@ -34,15 +39,18 @@ const KnowledgeCardModal = ({ recommendation, onClose }: { recommendation: Recom
 
         <div className="aspect-[16/9] bg-gradient-to-br from-white/80 to-gray-50/80 flex items-center justify-center relative">
           {slides[currentSlide].type === 'text' ? (
-            <div className="p-10 text-center max-w-3xl">
-              <div className="flex justify-center mb-5">
+            <div className="p-10 max-w-3xl w-full text-left">
+              <div className="flex justify-start mb-5">
                 <ShieldCheck className="w-11 h-11 text-indigo-500" />
               </div>
               <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-700 to-purple-600 mb-4">{slides[currentSlide].title}</h3>
-              <p className="text-lg text-gray-700 leading-relaxed">{slides[currentSlide].content}</p>
+              <p className="text-xs text-gray-500 mb-4">
+                来源页码：{recommendation.cardContent.sourcePage || recommendation.cardContent.sourcePages?.join(', ') || '未标注'}
+              </p>
+              <p className="text-lg text-gray-700 leading-relaxed whitespace-pre-line">{slides[currentSlide].content}</p>
             </div>
           ) : (
-            <img src={slides[currentSlide].src} alt="Knowledge Card" className="w-full h-full object-cover" />
+            <img src={slides[currentSlide].src} alt="Knowledge Card" className="w-full h-full object-contain p-4" />
           )}
 
           {slides.length > 1 && (
@@ -93,6 +101,7 @@ const AdminDashboard = () => {
   } = useStore()
   
   const [selectedRec, setSelectedRec] = useState<Recommendation | null>(null)
+  const [expandedRowId, setExpandedRowId] = useState<string | null>(null)
   const [currentPage, setCurrentPage] = useState(1)
   const [pageSize, setPageSize] = useState(10)
 
@@ -181,23 +190,36 @@ const AdminDashboard = () => {
         {/* Table */}
         <div className="glass rounded-3xl overflow-hidden neumorph-card">
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm border-collapse table-fixed">
+            <table className="w-full min-w-[1480px] text-left text-sm border-collapse table-fixed">
+              <colgroup>
+                <col className="w-[120px]" />
+                <col className="w-[120px]" />
+                <col className="w-[360px]" />
+                <col className="w-[280px]" />
+                <col className="w-[220px]" />
+                <col className="w-[180px]" />
+                <col className="w-[200px]" />
+              </colgroup>
               <thead className="bg-white/40 text-gray-700 font-semibold border-b border-white/30">
                 <tr>
-                  <th className="px-8 py-5 w-[110px]">员工ID</th>
-                  <th className="px-8 py-5 w-[130px]">场景</th>
-                  <th className="px-8 py-5 w-[30%]">错误情形</th>
-                  <th className="px-8 py-5 w-[20%]">涉及知识点</th>
-                  <th className="px-8 py-5 w-[15%]">涉及培训主题</th>
-                  <th className="px-8 py-5 w-[170px]">知识推送时间</th>
-                  <th className="px-8 py-5 w-[140px]">推荐知识卡片</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">员工ID</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">场景</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">错误情形</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">涉及知识点</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">涉及培训主题</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">知识推送时间</th>
+                  <th className="px-6 py-5 align-top whitespace-nowrap">推荐知识卡片</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/20">
-                {paginatedData.map((rec, idx) => (
-                  <tr key={rec.id} className="hover:bg-white/30 transition-all duration-300">
-                    <td className="px-8 py-5 font-semibold text-gray-800 truncate">{rec.employeeId}</td>
-                    <td className="px-8 py-5">
+                {paginatedData.map((rec) => {
+                  const isExpanded = expandedRowId === rec.id
+
+                  return (
+                    <Fragment key={rec.id}>
+                      <tr className="hover:bg-white/30 transition-all duration-300">
+                        <td className="px-6 py-5 align-top font-semibold text-gray-800 truncate">{rec.employeeId}</td>
+                        <td className="px-6 py-5 align-top">
                       <span className={cn(
                         "px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap",
                         rec.scenario === '合规考试' 
@@ -206,29 +228,97 @@ const AdminDashboard = () => {
                       )}>
                         {rec.scenario}
                       </span>
-                    </td>
-                    <td className="px-8 py-5">
-                      <div className="line-clamp-2 text-gray-700" title={rec.errorDescription}>
-                        {rec.errorDescription}
-                      </div>
-                    </td>
-                    <td className="px-8 py-5">
-                      <div className="line-clamp-2 text-gray-600" title={rec.knowledgePoint}>
-                        {rec.knowledgePoint}
-                      </div>
-                    </td>
-                    <td className="px-8 py-5 truncate text-gray-600" title={rec.trainingTheme}>{rec.trainingTheme}</td>
-                    <td className="px-8 py-5 text-gray-500 whitespace-nowrap">{rec.pushedAt}</td>
-                    <td className="px-8 py-5">
-                      <button 
-                        onClick={() => setSelectedRec(rec)}
-                        className="px-4 py-2 modern-btn text-sm"
-                      >
-                        查看卡片
-                      </button>
-                    </td>
-                  </tr>
-                ))}
+                        </td>
+                        <td className="px-6 py-5 align-top">
+                          <div className="line-clamp-2 break-words leading-6 text-gray-700" title={rec.errorDescription}>
+                            {rec.errorDescription}
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => setExpandedRowId(isExpanded ? null : rec.id)}
+                            aria-expanded={isExpanded}
+                            className="mt-2 text-xs font-semibold text-indigo-600 hover:text-indigo-800"
+                          >
+                            {isExpanded ? '收起' : '展开'}
+                          </button>
+                        </td>
+                        <td className="px-6 py-5 align-top">
+                          <div className="line-clamp-2 break-words leading-6 text-gray-600" title={rec.knowledgePoint}>
+                            {rec.knowledgePoint}
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => setExpandedRowId(isExpanded ? null : rec.id)}
+                            aria-expanded={isExpanded}
+                            className="mt-2 text-xs font-semibold text-indigo-600 hover:text-indigo-800"
+                          >
+                            {isExpanded ? '收起' : '展开'}
+                          </button>
+                        </td>
+                        <td className="px-6 py-5 align-top text-gray-600" title={rec.trainingTheme}>
+                          <div className="line-clamp-2 break-words leading-6">{rec.trainingTheme}</div>
+                          <button
+                            type="button"
+                            onClick={() => setExpandedRowId(isExpanded ? null : rec.id)}
+                            aria-expanded={isExpanded}
+                            className="mt-2 text-xs font-semibold text-indigo-600 hover:text-indigo-800"
+                          >
+                            {isExpanded ? '收起' : '展开'}
+                          </button>
+                        </td>
+                        <td className="px-6 py-5 align-top text-gray-500 whitespace-nowrap">{rec.pushedAt}</td>
+                        <td className="px-6 py-5 align-top">
+                          <div className="flex">
+                            <button
+                              type="button"
+                              onClick={() => setSelectedRec(rec)}
+                              className="px-4 py-2 modern-btn text-sm"
+                            >
+                              查看卡片
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+
+                      {isExpanded && (
+                        <tr className="bg-white/25">
+                          <td colSpan={7} className="px-6 pb-6 pt-0">
+                            <div className="rounded-2xl border border-white/50 bg-white/40 p-5 shadow-inner space-y-6">
+                              <div className="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+                                <span className="rounded-full bg-white/60 px-3 py-1">员工ID：{rec.employeeId}</span>
+                                <span className="rounded-full bg-white/60 px-3 py-1">场景：{rec.scenario}</span>
+                                <span className="rounded-full bg-white/60 px-3 py-1">知识推送时间：{rec.pushedAt}</span>
+                              </div>
+
+                              <section>
+                                <h3 className="mb-3 text-sm font-bold text-gray-800">推荐信息</h3>
+                                <div className="overflow-hidden rounded-xl border border-white/50 bg-white/55">
+                                  <div className="grid grid-cols-[150px_minmax(0,1fr)] gap-5 border-b border-white/45 px-4 py-3">
+                                    <p className="text-xs font-semibold leading-6 text-gray-500">涉及知识点</p>
+                                    <p className="whitespace-pre-wrap break-words text-sm leading-6 text-gray-700">{rec.knowledgePoint}</p>
+                                  </div>
+                                  <div className="grid grid-cols-[150px_minmax(0,1fr)] gap-5 border-b border-white/45 px-4 py-3">
+                                    <p className="text-xs font-semibold leading-6 text-gray-500">涉及培训主题</p>
+                                    <p className="whitespace-pre-wrap break-words text-sm leading-6 text-gray-700">{rec.trainingTheme}</p>
+                                  </div>
+                                  <div className="grid grid-cols-[150px_minmax(0,1fr)] gap-5 px-4 py-3">
+                                    <p className="text-xs font-semibold leading-6 text-gray-500">推荐知识卡片</p>
+                                    <p className="whitespace-pre-wrap break-words text-sm leading-6 text-gray-700">{rec.cardContent.title}</p>
+                                  </div>
+                                </div>
+                              </section>
+
+                              <section>
+                                <h3 className="mb-3 text-sm font-bold text-gray-800">错误具体信息</h3>
+                                <RecommendationEvidence recommendation={rec} />
+                              </section>
+                            </div>
+                          </td>
+                        </tr>
+                      )}
+                    </Fragment>
+                  )
+                })}
               </tbody>
             </table>
           </div>

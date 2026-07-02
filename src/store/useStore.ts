@@ -5,12 +5,32 @@ export interface KnowledgeCard {
   title: string
   content: string
   images: string[]
+  sourcePage?: string
+  sourcePages?: number[]
+  sourceText?: string
+  sourceContext?: string
+  pptOriginal?: string[]
+  employeeCard?: string[]
+  curationStatus?: string
+  curatedId?: string
 }
 
 export interface Recommendation {
   id: string
   employeeId: string
   scenario: string
+  questionId?: string
+  questionText?: string
+  optionText?: string
+  explanation?: string
+  userAnswer?: string
+  correctAnswer?: string
+  activityId?: string
+  activityType?: string
+  activityIssue?: string
+  activityIssueSource?: string
+  trainingContent?: string
+  mappingIssue?: string
   errorDescription: string
   knowledgePoint: string
   trainingTheme: string
