@@ -1,8 +1,7 @@
-import React from 'react'
 import { useStore } from './store/useStore'
 import AdminDashboard from './components/AdminDashboard'
 import UserDashboard from './components/UserDashboard'
-import { ShieldCheck, User, LayoutDashboard } from 'lucide-react'
+import { User, LayoutDashboard } from 'lucide-react'
 import { clsx, type ClassValue } from 'clsx'
 import { twMerge } from 'tailwind-merge'
 

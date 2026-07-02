@@ -1,12 +1,17 @@
-import React, { useState, useRef, useEffect } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { useStore, Recommendation } from '../store/useStore'
 import { BookOpen, Calendar, ArrowRight, ChevronLeft, ChevronRight, Search, ChevronDown, UserCircle, AlertTriangle, ShieldCheck, FileText } from 'lucide-react'
 import { clsx, type ClassValue } from 'clsx'
 import { twMerge } from 'tailwind-merge'
+import RecommendationEvidence from './RecommendationEvidence'
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
+
+type SlideItem =
+  | { type: 'text'; title: string; content: string }
+  | { type: 'image'; src: string }
 
 const SearchableUserSelect = ({ 
   users, 
@@ -106,9 +111,9 @@ const UserDashboard = () => {
   const userRecs = recommendations.filter(r => r.employeeId === activeUserId)
   const uniqueUsers = Array.from(new Set(recommendations.map(r => r.employeeId))).filter(Boolean).sort()
 
-  const slides = selectedRec ? [
-    { type: 'text', title: selectedRec.cardContent.title, content: selectedRec.cardContent.content },
-    ...selectedRec.cardContent.images.map(img => ({ type: 'image', src: img }))
+  const slides: SlideItem[] = selectedRec ? [
+    { type: 'text' as const, title: selectedRec.cardContent.title, content: selectedRec.cardContent.content },
+    ...selectedRec.cardContent.images.map(img => ({ type: 'image' as const, src: img }))
   ] : []
 
   return (
@@ -145,15 +150,18 @@ const UserDashboard = () => {
             <div className="glass rounded-3xl shadow-xl overflow-hidden neumorph-card max-w-4xl mx-auto">
               <div className="aspect-[16/9] bg-gradient-to-br from-white/70 to-indigo-50/50 relative flex items-center justify-center">
                 {slides[currentSlide].type === 'text' ? (
-                  <div className="p-10 text-center max-w-3xl">
-                    <div className="flex justify-center mb-6">
+                  <div className="p-10 max-w-3xl w-full text-left">
+                    <div className="flex justify-start mb-6">
                       <ShieldCheck className="w-12 h-12 text-indigo-500" />
                     </div>
                     <h2 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-700 to-purple-700 mb-5">{slides[currentSlide].title}</h2>
-                    <p className="text-lg text-gray-700 leading-relaxed">{slides[currentSlide].content}</p>
+                    <p className="text-xs text-gray-500 mb-4">
+                      来源页码：{selectedRec.cardContent.sourcePage || selectedRec.cardContent.sourcePages?.join(', ') || '未标注'}
+                    </p>
+                    <p className="text-lg text-gray-700 leading-relaxed whitespace-pre-line">{slides[currentSlide].content}</p>
                   </div>
                 ) : (
-                  <img src={slides[currentSlide].src} alt="Knowledge" className="w-full h-full object-cover" />
+                  <img src={slides[currentSlide].src} alt="Knowledge" className="w-full h-full object-contain p-4" />
                 )}
 
                 {slides.length > 1 && (
@@ -190,6 +198,11 @@ const UserDashboard = () => {
                   {currentSlide + 1} / {slides.length}
                 </div>
               </div>
+            </div>
+
+            <div className="glass rounded-3xl p-6 neumorph-card max-w-4xl mx-auto">
+              <h3 className="mb-4 text-sm font-bold text-gray-800">错误具体信息</h3>
+              <RecommendationEvidence recommendation={selectedRec} />
             </div>
           </div>
         ) : (
